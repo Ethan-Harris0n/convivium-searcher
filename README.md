@@ -1,6 +1,6 @@
 # Convivium
 
-A plan for a working monastery and school in the Northeast: a farm, workshops in old crafts (fermentation, pottery, carpentry), a coffee roastery and bar, and a retreat house, within reach of New York and Boston,
+A plan for identifying spot for a pseudo community farm / monastery in the Northeast: a farm, workshop (fermentation, pottery, carpentry), a coffee roastery and bar, and a retreat house, within reach of New York and Boston,
 
 This repository holds the site search, the financing research and a property shortlist.
 
