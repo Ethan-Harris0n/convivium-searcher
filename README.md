@@ -1,6 +1,6 @@
 # Convivium
 
-A plan for a working monastery and school in the Northeast: a farm, workshops in old crafts (fermentation, pottery, carpentry), a coffee roastery and bar, and a retreat house, within reach of New York and Boston. The idea leans on Ivan Illich's *Tools for Conviviality*: a place where people learn by making things together, closer to a small, self-built university than a resort.
+A plan for a working monastery and school in the Northeast: a farm, workshops in old crafts (fermentation, pottery, carpentry), a coffee roastery and bar, and a retreat house, within reach of New York and Boston,
 
 This repository holds the site search, the financing research and a property shortlist.
 
@@ -31,18 +31,6 @@ The full definitions, sources and caveats are in the page's data dictionary and 
 
 Views can be shared: the weights and filters are saved in the URL.
 
-## Deploying to Vercel
-
-The site is static, with no build step.
-
-1. Push this repository to GitHub.
-2. In Vercel, choose **Add New → Project**, import the repository, and leave the framework preset as **Other**. `vercel.json` already points Vercel at `site/`.
-3. Deploy. Later pushes redeploy automatically.
-
-Or from a terminal: `npm i -g vercel`, then `vercel --prod` in the repository root.
-
-To preview locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
-
 ## Rebuilding the site data
 
 `python3 scripts/export_site.py site/data` regenerates the compact files the page loads (`hexes.json`, `basemap.json`, `metadata.json`, `policy.json`, about 420 KB gzipped) from the files in `data/`.
@@ -58,7 +46,3 @@ The other scripts rebuild `data/` from raw downloads (Michelin, breweries, count
 - Basemap: Natural Earth (public domain)
 - Land values: USDA NASS 2026 state averages
 - State zoning and financing tables: compiled by hand from state statutes and program pages (see `scripts/state_policy.py`)
-
-## Caveats
-
-This is a research tool, not legal or financial advice. Listings, loan terms and program deadlines change; check each one before relying on it.
